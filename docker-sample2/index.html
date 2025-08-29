@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computer Science — A Minimal Page</title>
+  <style>
+    :root { --bg: #0d0f12; --card: #13161a; --text:#e6e7e9; --muted:#a9b0ba; --accent:#6aa0ff; --border:#22262c; }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+      background: var(--bg);
+      color: var(--text);
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 24px; }
+
+    .header {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 16px 20px; border: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.02), transparent);
+      border-radius: 16px; position: sticky; top: 12px; backdrop-filter: blur(6px);
+    }
+    h1 { font-size: 1.25rem; margin: 0; letter-spacing: .4px; }
+
+    nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 10px; border: 1px solid transparent; }
+    nav a:hover { color: var(--text); border-color: var(--border); }
+
+    section { margin: 28px 0; padding: 20px; border: 1px solid var(--border); border-radius: 16px; background: var(--card); }
+    section h2 { margin-top: 0; font-size: 1.1rem; }
+
+    ul { padding-left: 20px; margin: 10px 0; }
+
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+      background: #0b0d10; color: #d7e5ff; border: 1px solid var(--border); border-radius: 12px;
+    }
+    code { padding: .15em .35em; }
+    pre { padding: 14px; overflow: auto; }
+
+    kbd { background: #0b0d10; border: 1px solid var(--border); padding: 2px 6px; border-radius: 6px; }
+    .badge { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+    footer { margin: 32px 0; text-align: center; color: var(--muted); }
+    .small { font-size: .9rem; color: var(--muted); }
+    blockquote { margin: 0; padding: 12px 16px; border-left: 3px solid var(--accent); background: #0f1216; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Computer Science</h1>
+      <nav aria-label="Sections">
+        <a href="#what">What</a>
+        <a href="#areas">Core Areas</a>
+        <a href="#algo">Algorithm Idea</a>
+        <a href="#learn">Learn</a>
+      </nav>
+    </header>
+
+    <section id="what">
+      <span class="badge">overview</span>
+      <h2>What is Computer Science?</h2>
+      <p>Computer science is the study of computation and information—how to represent it, process it, and reason about it. It blends theory, engineering, and a dash of creativity.</p>
+      <blockquote><strong>Short version:</strong> we design instructions (algorithms) and the machines that run them.</blockquote>
+    </section>
+
+    <section id="areas">
+      <span class="badge">map</span>
+      <h2>Core Areas</h2>
+      <ul>
+        <li><strong>Algorithms & Data Structures</strong> — efficient problem solving.</li>
+        <li><strong>Systems</strong> — operating systems, networking, databases.</li>
+        <li><strong>Programming Languages</strong> — syntax, semantics, compilers.</li>
+        <li><strong>AI/ML</strong> — making predictions and decisions from data.</li>
+        <li><strong>Human–Computer Interaction</strong> — usable, accessible software.</li>
+        <li><strong>Theory</strong> — computability, complexity, cryptography.</li>
+      </ul>
+    </section>
+
+    <section id="algo">
+      <span class="badge">snippet</span>
+      <h2>A Minimal Algorithm Idea</h2>
+      <p class="small">Linear search scans a list for a target. It’s simple, but runs in <code>O(n)</code> time.</p>
+      <pre><code>// Pseudocode: linear search
+function findIndex(list, target):
+  for i from 0 to length(list)-1:
+    if list[i] == target:
+      return i
+  return -1</code></pre>
+      <p class="small">Make it faster with better data structures (e.g., binary search on a sorted array: <code>O(log n)</code>).</p>
+    </section>
+
+    <section id="learn">
+      <span class="badge">next steps</span>
+      <h2>How to Get Started</h2>
+      <ul>
+        <li>Pick one language and build tiny projects.</li>
+        <li>Practice problems weekly (<kbd>30–60</kbd> min a day).</li>
+        <li>Read code; then write your own.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p class="small">No images. Just text, code, and a minimal style.</p>
+    </footer>
+  </div>
+</body>
+</html>
